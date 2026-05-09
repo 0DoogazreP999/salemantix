@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+.venv/
+.qodo/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.pre_scale_upgrade.bak
